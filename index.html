@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DME Studio: GoWithDME, Jurnal Koneksi, Smartphone Empire</title>
+<meta name="description" content="DME Studio membuat tiga hal: GoWithDME untuk cari teman barengan, Jurnal Koneksi untuk catatan singkat, dan game Smartphone Empire.">
+<link rel="canonical" href="https://dme.gowithdme.com/">
+<link rel="icon" href="assets/gowithdme.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--latar:#f6f8f7;--tinta:#0d1b16;--redup:#52625b;--oren:#E4501A;--sisi:clamp(20px,6vw,88px)}
+@media (prefers-color-scheme:dark){:root{--latar:#0a1511;--tinta:#eef4f1;--redup:#9fb0a8}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--latar);color:var(--tinta);font:17px/1.6 "Instrument Sans",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--oren);outline-offset:3px}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1}
+header,footer{padding:24px var(--sisi);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header b{font:700 20px "Bricolage Grotesque",sans-serif}
+header a,footer a{text-decoration:none}
+.pembuka{padding:clamp(40px,10vh,120px) var(--sisi) clamp(36px,8vh,88px)}
+.pembuka h1{font-size:clamp(46px,9vw,128px);max-width:10ch}
+.pembuka p{margin-top:24px;max-width:46ch;color:var(--redup);font-size:19px}
+.daftar{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:36px;padding:0;list-style:none}
+.daftar a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.daftar img{width:32px;height:32px;border-radius:8px}
+.proyek{position:relative;overflow:hidden;display:grid;gap:40px;align-items:center;padding:clamp(56px,10vw,128px) var(--sisi)}
+@media (min-width:860px){.proyek{grid-template-columns:1.2fr 1fr;gap:72px}}
+.proyek>*{position:relative;min-width:0}
+.proyek h2{font-size:clamp(40px,6.4vw,88px);margin:24px 0 20px}
+.proyek p{max-width:44ch;opacity:.86}
+.ikon{width:72px;height:72px;border-radius:18px;display:block}
+.tombol{display:inline-block;margin-top:32px;padding:14px 26px;border-radius:999px;background:var(--t);color:var(--tt);text-decoration:none;font-weight:600}
+.tombol:hover{filter:brightness(1.1)}
+.go{background:#0F5C48;color:#fff;--t:#E4501A;--tt:#fff}
+.go::after{content:"";position:absolute;inset:0;background:url(assets/kontur.svg) center/cover;opacity:.16;pointer-events:none}
+.jk{background:#f1eadc;color:#2a1a15;--t:#a9251c;--tt:#fff}
+.se{background:#14163a;color:#eef0ff;--t:#14b8a6;--tt:#06201d}
+.isi{font:500 clamp(22px,2.6vw,32px)/1.35 "Bricolage Grotesque",sans-serif;list-style:none;padding:0}
+.isi li{padding:18px 0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
+.catatan{background:#fffdf8;border-radius:6px;padding:32px 28px;box-shadow:0 30px 60px -30px rgba(60,30,10,.45);transform:rotate(-1.5deg);border-top:6px solid #a9251c}
+.catatan blockquote{font:500 clamp(22px,2.6vw,30px)/1.35 "Bricolage Grotesque",sans-serif}
+.catatan small{display:block;text-align:right;margin-top:24px;color:#7a655c}
+.tahun{font:700 clamp(84px,13vw,190px)/.92 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.tahun span{display:block;color:transparent;-webkit-text-stroke:2px #5eead4}
+footer{color:var(--redup);font-size:15px;padding-block:40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><b>DME Studio</b><a href="mailto:info@gowithdme.com">info@gowithdme.com</a></header>
+<main>
+<section class="pembuka">
+  <h1>Tiga proyek, satu studio.</h1>
+  <p>Kami membuat tempat untuk pergi bareng, menulis dengan tenang, dan membangun perusahaan ponsel dari nol.</p>
+  <ul class="daftar">
+    <li><a href="#gowithdme"><img src="assets/gowithdme.svg" alt="">GoWithDME</a></li>
+    <li><a href="#jurnal"><img src="assets/jurkon.png" alt="">Jurnal Koneksi</a></li>
+    <li><a href="#empire"><img src="assets/empire.svg" alt="">Smartphone Empire</a></li>
+  </ul>
+</section>
+
+<section class="proyek go" id="gowithdme">
+  <div>
+    <img class="ikon" src="assets/gowithdme.svg" alt="">
+    <h2>GoWithDME</h2>
+    <p>Pergi sendiri? Cari teman nonton konser, festival, atau naik gunung di kotamu.</p>
+    <a class="tombol" href="https://gowithdme.com/">Buka GoWithDME</a>
+  </div>
+  <ul class="isi">
+    <li>Info event terbaru</li>
+    <li>Ajakan barengan</li>
+    <li>Komunitas per kota</li>
+  </ul>
+</section>
+
+<section class="proyek jk" id="jurnal">
+  <div>
+    <img class="ikon" src="assets/jurkon.png" alt="">
+    <h2>Jurnal Koneksi</h2>
+    <p>Media sosial buatan orang Indonesia. Tulisannya pendek, feed-nya ada ujung, dan kamu bisa menitip catatan untuk dirimu setahun lagi.</p>
+    <a class="tombol" href="https://jurkon.my.id/">Buka Jurnal Koneksi</a>
+  </div>
+  <figure class="catatan">
+    <blockquote>Cukup 250 karakter untuk bilang apa yang penting hari ini.</blockquote>
+    <small>250 karakter, tidak lebih</small>
+  </figure>
+</section>
+
+<section class="proyek se" id="empire">
+  <div>
+    <img class="ikon" src="assets/empire.svg" alt="">
+    <h2>Smartphone Empire</h2>
+    <p>Game simulasi bisnis ponsel, gratis di browser. Ada juga kabar, spesifikasi, rumor, dan jadwal rilis di blognya.</p>
+    <a class="tombol" href="https://smartphone-empire.my.id/">Buka Smartphone Empire</a>
+  </div>
+  <div class="tahun" role="img" aria-label="Dari tahun 2000 sampai era AI">2000<span>era AI</span></div>
+</section>
+</main>
+<footer><span>© 2026 DME Studio</span><a href="#">Kembali ke atas</a></footer>
+</body>
+</html>

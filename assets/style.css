@@ -1,14 +1,12 @@
 
-@font-face{font-family:Judul;src:url(font/judul.woff) format("woff");font-display:swap}
 @font-face{font-family:Teks;src:url(font/teks.woff) format("woff");font-weight:200 900;font-display:swap}
-:root{--latar:#fff;--tinta:#161616;--redup:#515459;--garis:#d9d9d6;--sisi:clamp(20px,5vw,48px)}
-@media (prefers-color-scheme:dark){:root{--latar:#141414;--tinta:#efefec;--redup:#adafb3;--garis:#363636}}
+:root{color-scheme:only light;--latar:#fff;--tinta:#161616;--redup:#515459;--garis:#d9d9d6;--sisi:clamp(20px,5vw,48px)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--latar);color:var(--tinta);font:400 18px/1.55 Teks,system-ui,sans-serif}
 .lebar{max-width:1080px;margin:0 auto;padding-inline:var(--sisi)}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
-h1,h2,.merek{font-family:Judul,Arial,sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.01em}
+h1,h2,.merek{font-family:Teks,system-ui,sans-serif;font-weight:800;line-height:1.1;letter-spacing:-.015em}
 header.lebar,footer.lebar{margin-inline:auto;max-width:calc(1080px - 2*var(--sisi))}
 @media (max-width:1079px){header.lebar,footer.lebar{margin-inline:var(--sisi);padding-inline:0}}
 @media (min-width:1080px){header.lebar,footer.lebar{padding-inline:0}}

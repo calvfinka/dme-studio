@@ -1,10 +1,8 @@
-@font-face{font-family:Judul;src:url(font/judul.woff) format("woff")}
-@font-face{font-family:Teks;src:url(font/teks.woff) format("woff")}
+@font-face{font-family:Teks;src:url(font/teks.woff) format("woff");font-weight:200 900}
 urlset{display:block;max-width:760px;margin:0 auto;padding:40px 20px;font:17px/1.5 Teks,system-ui,sans-serif;color:#161616}
-:root{background:#fff}
-urlset::before{content:"DME Studio sitemap";display:block;font:32px/1.2 Judul,Arial,sans-serif;padding-bottom:20px;border-bottom:2px solid #161616}
+:root{color-scheme:only light;background:#fff}
+urlset::before{content:"DME Studio sitemap";display:block;font:800 32px/1.2 Teks,system-ui,sans-serif;padding-bottom:20px;border-bottom:2px solid #161616}
 url{display:block;padding:14px 0;border-bottom:1px solid #d9d9d6}
 loc{display:block;font-weight:700;overflow-wrap:anywhere}
 lastmod{display:block;font-size:15px;color:#515459}
 lastmod::before{content:"Last updated: "}
-@media (prefers-color-scheme:dark){:root{background:#141414}urlset{color:#efefec}urlset::before{border-color:#efefec}url{border-color:#363636}lastmod{color:#adafb3}}

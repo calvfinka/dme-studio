@@ -157,3 +157,22 @@ figure img{border-radius:12px}
 
 .ide{background:var(--kartu);border-radius:16px;padding:24px;margin-bottom:56px}
 .ide h2{font-size:24px;margin-bottom:8px}
+
+/* menu */
+.burger{display:none}
+header nav b{display:none}
+@media(max-width:899px){
+  header.js .burger{display:grid;place-items:center;width:44px;height:44px;background:none;border:0;cursor:pointer}
+  .burger span,.burger span::before,.burger span::after{display:block;width:24px;height:2px;background:#fff}
+  .burger span::before,.burger span::after{content:"";position:absolute}
+  .burger span{position:relative}.burger span::before{top:-7px}.burger span::after{top:7px}
+  .terbuka .burger span{background:transparent}
+  .terbuka .burger span::before{top:0;transform:rotate(45deg)}
+  .terbuka .burger span::after{top:0;transform:rotate(-45deg)}
+  header.js nav{display:none;flex:1 0 100%;margin:0;padding:0;max-height:calc(100vh - 90px);overflow-y:auto}
+  header.js.terbuka nav{display:flex;flex-direction:column;gap:0}
+  header.js nav b{display:block;margin-top:16px;font-size:13px;color:#9a9aa3}
+  header.js nav a{padding:12px 0;font-size:18px}
+  header.js nav .bahasa{margin-top:16px;border-top:1px solid var(--hitam-garis)}
+}
+@media(min-width:900px){header nav{flex-wrap:wrap;gap:20px}}

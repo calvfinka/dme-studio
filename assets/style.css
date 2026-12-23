@@ -154,3 +154,6 @@ figure img{border-radius:12px}
 @media(min-width:760px){.pentas article{grid-template-columns:1fr 300px}.pentas article img{order:2;width:260px}}
 @media(prefers-reduced-motion:no-preference){.pentas{transition:background-color .4s,box-shadow .4s}.pentas article.aktif img{animation:naik .45s ease-out}}
 @keyframes naik{from{transform:translateY(24px) rotate(3deg);opacity:0}}
+
+.ide{background:var(--kartu);border-radius:16px;padding:24px;margin-bottom:56px}
+.ide h2{font-size:24px;margin-bottom:8px}

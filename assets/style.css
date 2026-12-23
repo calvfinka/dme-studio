@@ -176,3 +176,14 @@ header nav b{display:none}
   header.js nav .bahasa{margin-top:16px;border-top:1px solid var(--hitam-garis)}
 }
 @media(min-width:900px){header nav{flex-wrap:wrap;gap:20px}}
+
+/* sitemap */
+.petak{display:grid;gap:40px;padding-block:32px 72px}
+@media(min-width:760px){.petak{grid-template-columns:1fr 1fr;gap:64px}}
+.petak h2{font-size:26px}
+.petak h3{font-size:15px;color:var(--redup);margin:24px 0 4px}
+.petak ul{list-style:none}
+.petak li{padding:12px 0;border-bottom:1px solid var(--garis)}
+.petak a{display:block;font-weight:700;text-decoration:none}
+.petak a:hover{color:var(--pink)}
+.petak span{font-size:15px;color:var(--redup)}

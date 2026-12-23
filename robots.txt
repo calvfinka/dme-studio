@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dme.gowithdme.com/sitemap.xml
+Sitemap: https://dme.my.id/sitemap.xml

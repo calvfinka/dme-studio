@@ -123,3 +123,17 @@ footer :focus-visible{outline-color:#fff}
 }
 .dme{color:var(--pink)!important}
 @media (prefers-reduced-motion:no-preference){.tombol,header nav a,.daftar a{transition:background-color .15s,border-color .15s,color .15s}}
+
+/* v4: tampilan lebih tenang */
+.label{background:none;padding:0;text-transform:none;letter-spacing:0;font-size:15px;margin-bottom:8px;color:var(--warna,var(--pink-teks))}
+.label::before,.tombol::after{content:none}
+.tombol{border-radius:10px;padding:14px 24px}
+header nav{gap:24px}
+header nav a{padding:6px 0;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#d6d6dc}
+header nav a:hover{border-color:var(--pink-terang);color:#fff}
+header nav a[aria-current=page]{background:none;color:#fff;border-color:var(--pink-terang)}
+header nav a[aria-current=page] .dme{color:var(--pink-terang)!important}
+.pembuka{padding-block:48px 60px}
+main>.pembuka{margin-bottom:40px}
+.proyek{border-radius:16px}
+figure img{border-radius:12px}

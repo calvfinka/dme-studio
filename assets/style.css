@@ -137,3 +137,20 @@ header nav a[aria-current=page] .dme{color:var(--pink-terang)!important}
 main>.pembuka{margin-bottom:40px}
 .proyek{border-radius:16px}
 figure img{border-radius:12px}
+
+/* etalase */
+.pentas{--warna:#0f5c48;background:var(--warna);box-shadow:0 0 0 100vmax var(--warna);clip-path:inset(0 -100vmax);color:#fff;padding-block:40px 48px;margin-bottom:40px}
+.pentas>p{margin-top:12px;max-width:52ch}
+.pilih{display:none;flex-wrap:wrap;gap:8px;margin-block:24px}
+.pentas.js .pilih{display:flex}
+.pilih button{font:600 15px Teks,system-ui,sans-serif;padding:10px 16px;border-radius:10px;border:1px solid #fff8;background:none;color:#fff;cursor:pointer}
+.pilih button[aria-pressed=true]{background:#fff;color:#111}
+.pentas article{display:grid;gap:24px;margin-top:24px;align-items:center}
+.pentas.js article{margin-top:0;display:none}
+.pentas.js article.aktif{display:grid}
+.pentas article img{width:min(240px,70%);height:auto;justify-self:center;border:8px solid #111;border-radius:32px;box-shadow:0 24px 48px #0006}
+.pentas .tombol{background:#fff;border-color:#fff;color:#111}
+.pentas .aksi{align-items:center}
+@media(min-width:760px){.pentas article{grid-template-columns:1fr 300px}.pentas article img{order:2;width:260px}}
+@media(prefers-reduced-motion:no-preference){.pentas{transition:background-color .4s,box-shadow .4s}.pentas article.aktif img{animation:naik .45s ease-out}}
+@keyframes naik{from{transform:translateY(24px) rotate(3deg);opacity:0}}

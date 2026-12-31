@@ -9,7 +9,7 @@ function dunia(i,kelas){var d=el('div','dunia '+kelas);art[i].appendChild(d);art
 var g=dunia(0,'tiket'),ket=el('small','',T('Next on GoWithDME','Acara berikutnya')),jd=el('b','',T('Find your next outing','Cari acara berikutnya')),info=el('span'),a=el('a','',T('See the event','Lihat acara'));
 a.href='https://gowithdme.com/'+(id?'id':'en')+'/';g.append(ket,jd,info,a);
 var hari=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jakarta'});
-fetch('https://jhqkylnqvhrljpaknjcg.supabase.co/rest/v1/events?select=title,title_en,slug,event_date,cities(name)&status=eq.published&dibatalkan=not.is.true&event_date=gte.'+hari+'&order=event_date.asc&limit=1',{headers:{apikey:'sb_publishable_WEpourxfk4IKga2XyxKucQ_hkmxuJnY'}})
+fetch('https://jhqkylnqvhrljpaknjcg.supabase.co/rest/v1/events?select=title,title_en,slug,event_date,cities(name)&status=eq.published&dibatalkan=not.is.true&event_date=gte.'+hari+'&order=event_date.asc,id.asc&limit=1',{headers:{apikey:'sb_publishable_WEpourxfk4IKga2XyxKucQ_hkmxuJnY'}})
 .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var e=d[0];if(!e)return;
   jd.textContent=(!id&&e.title_en)||e.title;a.href+='e/'+encodeURIComponent(e.slug);
   info.textContent=new Date(e.event_date+'T00:00:00').toLocaleDateString(id?'id-ID':'en-GB',{day:'numeric',month:'long',year:'numeric'})+(e.cities?', '+e.cities.name:'')}).catch(function(){});

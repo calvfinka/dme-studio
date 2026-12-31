@@ -22,7 +22,7 @@ function acara(kota){return ambil('events?select=title,title_en,slug,event_date,
 function semua(n){return(id?'Lihat semua':'See all')+(n&&n!=='*'?' ('+n+')':'')}
 var simpan={baca:function(){try{return localStorage.getItem('kota')||''}catch(e){return''}},tulis:function(v){try{localStorage.setItem('kota',v)}catch(e){}}};
 acara('').then(function(r){
-  var w=blok('acara',id?'Event terdekat':'Upcoming events',r.isi,situs,semua(r.n));if(!w)return;
+  var w=blok('acara',id?'Acara di GoWithDME':'Happening on GoWithDME',r.isi,situs,semua(r.n));if(!w)return;
   return ambil('cities?select=id,name,events!inner(id)&events.status=eq.published&events.dibatalkan=not.is.true&events.event_date=gte.'+hari+'&order=name.asc').then(function(k){
     var p=buat('select'),urut=0;p.setAttribute('aria-label',id?'Pilih kota':'Choose a city');
     [{id:'',name:id?'Semua kota':'All cities'}].concat(k.d).forEach(function(c){var o=buat('option',c.name);o.value=c.id;p.appendChild(o)});
@@ -36,7 +36,7 @@ acara('').then(function(r){
     var lama=simpan.baca();p.value=lama;if(lama&&p.value===lama)pakai();else p.value=''})
 }).catch(function(){});
 ambil('blog_posts?select=title,slug,category,published_at&status=eq.published&published_at=lte.'+new Date().toISOString()+'&order=published_at.desc&limit=3').then(function(r){
-  blok('artikel',id?'Artikel terbaru':'Latest articles',r.d.map(function(p){var k=p.category.replace(/-/g,' ');
+  blok('artikel',id?'Dari blog GoWithDME':'From the GoWithDME blog',r.d.map(function(p){var k=p.category.replace(/-/g,' ');
     return{judul:p.title,url:'https://blog.gowithdme.com/'+encodeURIComponent(p.category)+'/'+encodeURIComponent(p.slug),tanda:'',ket:k.charAt(0).toUpperCase()+k.slice(1)+' · '+tgl(p.published_at.slice(0,10))+(id?'':' · Indonesian')}}),
     'https://blog.gowithdme.com/',id?'Lihat semua':'See all')
 }).catch(function(){});

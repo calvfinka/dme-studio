@@ -17,7 +17,7 @@ function bulan(d){var t=new Date(d+'T00:00:00');return t.getDate()+'\n'+t.toLoca
 function tgl(d){return new Date(d+'T00:00:00').toLocaleDateString(id?'id-ID':'en-GB',{day:'numeric',month:'short',year:'numeric'})}
 var L=id?'id':'en',situs='https://gowithdme.com/'+L+'/';
 var saring='status=eq.published&dibatalkan=not.is.true&event_date=gte.'+hari;
-function acara(kota){return ambil('events?select=title,title_en,slug,event_date,cities(name)&'+saring+(kota?'&city_id=eq.'+encodeURIComponent(kota):'')+'&order=event_date.asc&limit=3').then(function(r){
+function acara(kota){return ambil('events?select=title,title_en,slug,event_date,cities(name)&'+saring+(kota?'&city_id=eq.'+encodeURIComponent(kota):'')+'&order=event_date.asc&limit=3'+(kota?'':'&offset=1')).then(function(r){
   return{n:r.n,isi:r.d.map(function(e){return{judul:(!id&&e.title_en)||e.title,url:situs+'e/'+encodeURIComponent(e.slug),tanda:bulan(e.event_date),ket:e.cities?e.cities.name:''}})}})}
 function semua(n){return(id?'Lihat semua':'See all')+(n&&n!=='*'?' ('+n+')':'')}
 var simpan={baca:function(){try{return localStorage.getItem('kota')||''}catch(e){return''}},tulis:function(v){try{localStorage.setItem('kota',v)}catch(e){}}};

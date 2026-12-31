@@ -285,3 +285,22 @@ footer.lebar{flex:0 0 auto}
 .opsi button{font:700 13px Teks,system-ui,sans-serif;padding:8px 2px;border-radius:8px;border:1px solid #fff8;background:none;color:#fff;cursor:pointer}
 .opsi button[aria-pressed=true]{background:#fff;color:#111}
 @media(prefers-reduced-motion:no-preference){.pentas article.aktif .dunia{animation:naik .45s ease-out}.hp.pasang{animation:pasang .35s ease-out}@keyframes pasang{50%{transform:scale(1.07)}}.pentas[data-dunia=gunung]{animation:geser 30s linear infinite}@keyframes geser{to{background-position:600px 0}}}
+
+/* v16: lebih lega, garis waktu */
+.pentas{margin-bottom:40px}
+#terbaru{margin-bottom:48px}
+#terbaru select{margin-bottom:2px}
+.jalur{margin-bottom:40px}
+.jalur h2{font-size:21px;margin-bottom:18px}
+.jalur ol{list-style:none;display:grid}
+.jalur li{position:relative;padding:0 0 20px 28px;border-left:2px solid var(--garis);margin-left:7px}
+.jalur li::before{content:"";position:absolute;left:-8px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--titik,#1d4ed8);box-shadow:0 0 0 4px #fff}
+.jalur li:nth-child(2){--titik:#a4261e}.jalur li:nth-child(3){--titik:#0f5c48}.jalur li:nth-child(4){--titik:#c5246d}
+.jalur li:last-child{border-color:transparent;padding-bottom:0}
+.jalur b{display:block;line-height:1.3}
+.jalur span{display:block;font-size:15px;color:var(--redup);line-height:1.45}
+.jalur p{margin-top:20px}.jalur p a{font-weight:700;color:var(--pink-teks)}
+@media(min-width:760px){.jalur ol{grid-template-columns:repeat(4,1fr)}
+ .jalur li,.jalur li:last-child{margin:0;padding:26px 20px 0 0;border-left:0;border-top:2px solid var(--garis)}
+ .jalur li::before{left:0;top:-8px}}
+#kuis{margin-bottom:32px}

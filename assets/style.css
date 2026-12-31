@@ -187,3 +187,12 @@ header nav b{display:none}
 .petak a{display:block;font-weight:700;text-decoration:none}
 .petak a:hover{color:var(--pink)}
 .petak span{font-size:15px;color:var(--redup)}
+
+/* v8: info di atas gambar, pemilih satu baris, footer di bawah */
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+header.lebar,main.lebar,footer.lebar{width:100%}
+main{flex:1 0 auto}
+.pentas article img{order:2}
+.pilih{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:4px 0;margin-block:20px}
+.pilih button{flex:none}
+@media(max-width:479px){.pilih{gap:6px}.pilih button{font-size:13px;padding:10px 9px}}

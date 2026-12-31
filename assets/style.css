@@ -227,3 +227,19 @@ footer.lebar{flex:1 0 auto;align-content:flex-start;padding-block:24px 32px}
 #terbaru li{padding:10px 0;border-bottom:1px solid var(--garis)}
 #terbaru a{display:block;font-weight:700;text-decoration:none;line-height:1.35}
 #terbaru span{font-size:14px;color:var(--redup)}
+
+/* v12: daftar lebih rapi */
+main{flex:1 0 auto}
+footer.lebar{flex:0 0 auto}
+#terbaru{gap:28px;margin-bottom:28px;align-items:start}
+#terbaru .acara{order:-1}
+#terbaru .judul{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:2px solid var(--tinta)}
+#terbaru h2{margin:0}
+#terbaru .judul a{font-size:14px;font-weight:700;color:var(--pink-teks);white-space:nowrap}
+#terbaru li{padding:0}
+#terbaru li a{display:flex;gap:14px;align-items:center;padding:12px 0}
+#terbaru b{display:block;font-size:16px;line-height:1.35}
+#terbaru span{display:block;margin-top:3px}
+#terbaru li a:hover b{color:var(--pink-teks)}
+#terbaru .tanda{flex:none;width:52px;padding:7px 0;border-radius:10px;background:#0f5c48;color:#fff;font-size:15px;font-weight:800;line-height:1.15;text-align:center;white-space:pre-line}
+#terbaru .artikel .tanda{display:none}

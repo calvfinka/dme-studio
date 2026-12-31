@@ -255,3 +255,33 @@ footer.lebar{flex:0 0 auto}
 #kuis button.salah{background:#a4261e;border-color:#a4261e}
 #kuis button.lanjut,#kuis .tombol{background:#fff;border-color:#fff;color:#111}
 #kuis .tombol{padding:10px 18px;font-size:15px}
+
+/* v15: tiga dunia */
+.pentas article.hidup>img{display:none}
+.pentas .dunia{order:2;justify-self:center;width:min(300px,100%);margin-bottom:28px;color:#111}
+.pentas[data-dunia=gunung]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='160' fill='none' stroke='white' stroke-opacity='.09'%3E%3Cpath d='M0 40Q150-10 300 40T600 40M0 80Q150 10 300 80T600 80M0 120Q150 50 300 120T600 120'/%3E%3C/svg%3E")}
+.pentas[data-dunia=kertas]{background-image:repeating-linear-gradient(transparent 0 31px,#ffffff17 31px 32px)}
+.pentas[data-dunia=kota]{background-image:linear-gradient(30deg,#ffffff12 1px,transparent 1px),linear-gradient(150deg,#ffffff12 1px,transparent 1px);background-size:48px 28px}
+.tiket{background:#fff;border-radius:18px;padding:22px;display:grid;gap:8px;transform:rotate(-2deg);box-shadow:0 20px 40px #0005}
+.tiket small{color:#5b5e66}.tiket b{font-size:21px;line-height:1.25}
+.pentas .tiket a{margin-top:8px;padding-top:14px;border-top:2px dashed #c9c9d0;font-weight:700;color:#0f5c48}
+.kertas{background:#fffdf7;border-radius:6px;padding:18px;box-shadow:0 20px 40px #0005}
+.kertas textarea{width:100%;height:150px;border:0;resize:none;background:repeating-linear-gradient(transparent 0 27px,#e4ddcc 27px 28px);font:400 17px/28px Teks,system-ui,sans-serif;color:#111;background-attachment:local}
+.kertas .bawah{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:12px}
+.kertas small{color:#5b5e66;line-height:1.35}
+.cincin{--isi:0%;flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#fffdf7 58%,transparent 60%),conic-gradient(#a4261e var(--isi),#e4ddcc 0);font-size:13px;font-weight:800}
+.rakit{display:grid;gap:16px;justify-items:center;color:#fff}
+.pentas .rakit{color:#fff}
+.hp{position:relative;width:120px;height:220px;border:6px solid #0b0b12;border-radius:22px;background:#0b0b12;box-shadow:0 20px 40px #0006}
+.hp i{position:absolute;font-style:normal}
+.hp .layar{inset:0;border-radius:16px;background:#64748b}
+.hp[data-layar=OLED] .layar{background:linear-gradient(160deg,#7c3aed,#0b0b12)}
+.hp[data-layar=AMOLED] .layar{background:linear-gradient(160deg,#22d3ee,#db2777 55%,#000)}
+.hp .kamera{top:8px;left:8px;display:flex;gap:4px}
+.kamera u{width:12px;height:12px;border-radius:50%;background:#000;border:2px solid #cbd5e1}
+.hp .chip{left:36px;top:90px;padding:8px 10px;border-radius:6px;background:#0008;font-weight:800}
+.opsi{display:grid;gap:8px;width:100%}
+.opsi div{display:grid;grid-template-columns:64px repeat(3,1fr);gap:6px;align-items:center;font-size:14px}
+.opsi button{font:700 13px Teks,system-ui,sans-serif;padding:8px 2px;border-radius:8px;border:1px solid #fff8;background:none;color:#fff;cursor:pointer}
+.opsi button[aria-pressed=true]{background:#fff;color:#111}
+@media(prefers-reduced-motion:no-preference){.pentas article.aktif .dunia{animation:naik .45s ease-out}.hp.pasang{animation:pasang .35s ease-out}@keyframes pasang{50%{transform:scale(1.07)}}.pentas[data-dunia=gunung]{animation:geser 30s linear infinite}@keyframes geser{to{background-position:600px 0}}}

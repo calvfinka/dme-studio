@@ -21,3 +21,10 @@ main.lebar{padding-bottom:88px}
 .riwayat li span{color:var(--redup)}
 .kerja p{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:20px}
 @media(min-width:820px){.produk{grid-template-columns:repeat(3,1fr)}.riwayat ol{grid-template-columns:repeat(4,1fr)}.produk img{aspect-ratio:4/5}}
+header nav{flex-wrap:nowrap;overflow-x:auto;max-width:100%}
+.produk figure{position:relative}
+.coba-tombol{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);white-space:nowrap;font:600 14px Teks,sans-serif;padding:10px 18px;border:0;border-radius:999px;background:#fff;color:var(--tinta);box-shadow:0 4px 18px #0004;cursor:pointer}
+.coba[open]{display:flex;flex-direction:column;gap:10px;margin:auto;padding:10px;border:0;border-radius:28px;background:var(--tinta);width:min(410px,96vw);height:min(800px,92vh)}
+.coba::backdrop{background:#000b}
+.coba button{align-self:flex-end;font:600 14px Teks,sans-serif;padding:7px 16px;border:0;border-radius:999px;background:#fff;cursor:pointer}
+.coba iframe{flex:1;width:100%;border:0;border-radius:20px;background:#fff}

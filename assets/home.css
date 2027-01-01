@@ -1,0 +1,23 @@
+header.lebar{padding-block:18px}
+header nav a{background:none;border-color:transparent;padding-inline:10px}
+main.lebar{padding-bottom:88px}
+.intro{padding-block:clamp(56px,10vw,112px) 48px}
+.intro h1{font-size:clamp(36px,6vw,64px);max-width:14em;letter-spacing:-.035em}
+.intro p{margin-top:20px;max-width:52ch;font-size:18px;color:var(--redup)}
+.produk{display:grid;gap:24px}
+.produk article{display:flex;flex-direction:column;border:1px solid var(--garis);border-radius:16px;overflow:hidden}
+.produk figure{background:var(--kartu);border-top:3px solid var(--c);padding:24px 24px 0}
+.produk img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:10px 10px 0 0}
+.produk div{display:flex;flex-direction:column;flex:1;padding:24px}
+.produk h2{font-size:22px}
+.produk div>p{margin-top:8px;color:var(--redup)}
+.produk .aksi{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:auto;padding-top:24px}
+.tbl{background:var(--tinta);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:8px}
+.produk i,.riwayat i{font-style:normal;color:inherit}
+.riwayat,.kerja{margin-top:96px;border-top:1px solid var(--garis);padding-top:40px}
+.riwayat h2,.kerja h2{font-size:28px}
+.riwayat ol{list-style:none;display:grid;gap:28px;margin-block:32px 24px}
+.riwayat li b{display:block}
+.riwayat li span{color:var(--redup)}
+.kerja p{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:20px}
+@media(min-width:820px){.produk{grid-template-columns:repeat(3,1fr)}.riwayat ol{grid-template-columns:repeat(4,1fr)}.produk img{aspect-ratio:4/5}}

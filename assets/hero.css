@@ -1,0 +1,51 @@
+/* Poles hero: hapus file ini untuk kembali ke tampilan lama */
+@property --warna{syntax:"<color>";inherits:true;initial-value:#0f5c48}
+body{overflow-x:clip}
+.pentas,.pentas[data-dunia]{position:relative;isolation:isolate;background:none;box-shadow:none;animation:none;clip-path:inset(0 calc(50% - 50vw))}
+.pentas::before,.pentas::after{content:"";position:absolute;inset:0 calc(50% - 50vw);pointer-events:none}
+.pentas::before{z-index:-3;background:radial-gradient(60% 40% at 65% 72%,#ffffff30,transparent 70%),linear-gradient(165deg,color-mix(in srgb,var(--warna),#000 45%),var(--warna) 55%,color-mix(in srgb,var(--warna),#fff 16%))}
+.pentas::after{z-index:-2}
+.pentas[data-dunia=gunung]::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='80' fill='none' stroke='white' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M0 40Q150-10 300 40T600 40'/%3E%3C/svg%3E")}
+.pentas[data-dunia=kertas]::after{background:linear-gradient(90deg,transparent 12px,#ffb4a866 12px 14px,transparent 14px),repeating-linear-gradient(transparent 0 27px,#ffffff2b 27px 28px)}
+.pentas[data-dunia=kota]::after{background:radial-gradient(circle,#ffffff40 3px,transparent 4px) 0 0/48px 48px,linear-gradient(#ffffff1f 1px,transparent 1px) 0 24px/48px 48px,linear-gradient(90deg,#ffffff1f 1px,transparent 1px) 24px 0/48px 48px}
+
+/* Nama raksasa di latar */
+.pentas article::before{position:absolute;z-index:-1;right:calc(50% - 50vw - 24px);bottom:35%;white-space:nowrap;pointer-events:none;font-size:clamp(84px,24vw,220px);font-weight:800;line-height:1;letter-spacing:-.04em;color:#ffffff14}
+.pentas article:nth-of-type(1)::before{content:"GoWithDME"}
+.pentas article:nth-of-type(2)::before{content:"Jurnal"}
+.pentas article:nth-of-type(3)::before{content:"Empire"}
+
+/* Widget lebih besar, miring, melayang */
+.pentas .dunia{width:min(340px,92%);margin-block:18px 44px}
+.pentas .tiket,.pentas .kertas{box-shadow:0 28px 50px #0008,0 0 70px 6px #ffffff2b}
+.pentas .tiket{rotate:-2deg;padding:26px}
+.pentas .tiket b{font-size:25px}
+.pentas .kertas{rotate:2deg;padding:22px}
+.pentas .hp{width:156px;height:286px;border-radius:28px;rotate:-5deg;box-shadow:0 28px 50px #0008,0 0 70px 8px #ffffff33;transition:border-color .5s,box-shadow .5s}
+.hp .layar{border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#94a3b8,#334155)}
+.hp .chip{left:52px;top:122px;padding:10px 13px}
+.hp .kamera{top:11px;left:11px}
+
+/* Level chip: A2 dan A3 */
+.rakit:has(.opsi div:first-child button:nth-of-type(2)[aria-pressed=true]) .hp{border-color:#cbd5e1}
+.rakit:has(.opsi div:first-child button:nth-of-type(3)[aria-pressed=true]) .hp{border-color:#e8c36a;box-shadow:0 28px 50px #0008,0 0 60px 14px #ffd77a66}
+.rakit:has(.opsi div:first-child button:nth-of-type(n+2)[aria-pressed=true]) .layar::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#ffffff55 50%,transparent 65%)}
+.rakit:has(.opsi div:first-child button:nth-of-type(3)[aria-pressed=true]) .chip{background:linear-gradient(135deg,#fff1b8,#d99a2b);color:#111}
+.rakit:has(.opsi div:first-child button:nth-of-type(3)[aria-pressed=true]) .kamera u{border-color:#e8c36a;box-shadow:0 0 8px #ffd77a}
+
+@media(min-width:760px){.pentas article{grid-template-columns:1fr 360px}}
+
+@media(prefers-reduced-motion:no-preference){
+.pentas,.pentas[data-dunia]{transition:--warna .8s ease}
+.pentas[data-dunia=gunung]::after{animation:h-a .8s,h-ombak 30s linear infinite}
+.pentas[data-dunia=kertas]::after{animation:h-b .8s}
+.pentas[data-dunia=kota]::after{animation:h-c .8s}
+.pentas article.aktif::before{animation:h-a 1s}
+.pentas article.aktif .dunia{animation:h-naik .7s ease-out}
+.rakit:has(.opsi div:first-child button:nth-of-type(3)[aria-pressed=true]) .layar::after{animation:h-kilau 2.6s ease-in-out infinite}
+}
+@keyframes h-a{from{opacity:0}}@keyframes h-b{from{opacity:0}}@keyframes h-c{from{opacity:0}}
+@keyframes h-ombak{to{background-position:600px 0}}
+@keyframes h-naik{from{opacity:0;translate:0 24px}}
+@keyframes h-kilau{from{translate:-100% 0}to{translate:100% 0}}
+html,body{overflow-x:clip}

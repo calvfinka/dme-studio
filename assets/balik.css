@@ -1,0 +1,13 @@
+.layar-d.balik{width:min(520px,96vw);max-height:94vh;max-height:94dvh;padding:0 18px 20px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+.balik .atas{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0 10px;background:#0b0b12}
+.balik .atas .tutup{float:none}
+.balik section{margin-bottom:22px}
+.balik h3{font-size:16px;margin-bottom:10px;color:#7ee2b8}
+.balik h4{font-size:15px}
+.balik p{font-size:15px;margin-bottom:10px}
+.layar-d.balik dl{display:grid;grid-template-columns:1fr 1fr;margin-bottom:10px}
+.balik dd{overflow-wrap:anywhere}
+.balik .salin{background:none;border:1px solid #fff6;color:#fff;border-radius:8px;padding:8px 14px;cursor:pointer}
+.balik .kotak{border:1px solid #3a3a4a;border-radius:10px;padding:10px;text-align:center}
+.balik .kotak b{display:block}.balik .kotak span{font-size:13px;color:#a5a5b4}
+.balik .panah{text-align:center;color:#7ee2b8;line-height:1.6}
